@@ -1,2 +1,47 @@
 Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
 Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+Traceback (most recent call last):
+  File "E:\Workspace\News-Daily\news_discord.py", line 2, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+Traceback (most recent call last):
+  File "E:\Workspace\News-Daily\news_discord.py", line 16, in <module>
+    log("\u0e40\u0e23\u0e34\u0e48\u0e21\u0e14\u0e36\u0e07\u0e02\u0e48\u0e32\u0e27...")
+  File "E:\Workspace\News-Daily\news_discord.py", line 9, in log
+    print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] {msg}", flush=True)
+  File "C:\Users\natti\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 22-33: character maps to <undefined>
+Traceback (most recent call last):
+  File "E:\Workspace\News-Daily\news_discord.py", line 17, in <module>
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\natti\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natti\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\natti\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "E:\Workspace\News-Daily\news_discord.py", line 26, in <module>
+    requests.post(DISCORD_WEBHOOK, json={"content": result.stdout})
+  File "C:\Users\natti\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natti\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natti\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\sessions.py", line 578, in request
+    prep = self.prepare_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\natti\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\sessions.py", line 487, in prepare_request
+    p.prepare(
+  File "C:\Users\natti\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\models.py", line 369, in prepare
+    self.prepare_url(url, params)
+  File "C:\Users\natti\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\models.py", line 440, in prepare_url
+    raise MissingSchema(
+requests.exceptions.MissingSchema: Invalid URL 'YOUR_DISCORD_WEBHOOK_URL': No scheme supplied. Perhaps you meant https://YOUR_DISCORD_WEBHOOK_URL?
